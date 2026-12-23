@@ -1,4 +1,12 @@
 #!/usr/bin/env Rscript
+# ==============================================================================
+# Project     : synthetic-variant-calling-benchmark
+# File        : analysis_vaf.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 suppressPackageStartupMessages({
   library(VariantAnnotation)
   library(dplyr)

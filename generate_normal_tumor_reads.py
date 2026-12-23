@@ -1,4 +1,12 @@
 #!/usr/bin/env python3
+# ==============================================================================
+# Project     : synthetic-variant-calling-benchmark
+# File        : generate_normal_tumor_reads.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 Generate synthetic paired-end FASTQ reads for:
   - NORMAL sample
