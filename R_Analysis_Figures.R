@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : synthetic-variant-calling-benchmark
+# File        : R_Analysis_Figures.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 ##############################################
 # R_Analysis_Figures
 ##############################################
